@@ -69,6 +69,7 @@
   },
   "overrides": {
     "minimatch": "^11.0.10",
-    "cross-spawn": "^7.1.0"
+    "cross-spawn": "^7.1.0",
+    "@typescript/native": "$@typescript/native"
   }
 }
